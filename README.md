@@ -98,3 +98,13 @@ Based on the findings, the following recommendations are proposed:
 This project demonstrates how Python and Microsoft Excel can be used to transform raw retail transaction data into meaningful business insights.
 
 The analysis highlights the importance of understanding sales concentration, product performance, geographical distribution, and return patterns to support data-driven business decisions.
+
+## Project Files
+
+The following files are included in this repository:
+
+| File | Description |
+|---|---|
+| [Python Notebook](retail_sales_analysis.ipynb) | Data cleaning, processing, and exploratory data analysis using Python. |
+| [Analysis Report](Laporan_Analisis_Penjualan_Ritel_Revisi.pdf) | Business findings, insights, and recommendations. |
+| [Excel Workbook](Retail_Sales_Analysis.xlsx) | Cleaned dataset and summarized analysis tables. |
